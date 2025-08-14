@@ -1,0 +1,56 @@
+body{
+    background-color: hsl(47, 88%, 63%);
+    margin: 20%;
+}
+.main{
+    font-family: "Figtree", sans-serif;
+    background-color: hsl(0, 0%, 100%);
+    width: 300px;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 8px 8px 0px 0px black;
+    cursor: pointer;
+}
+.hero{
+    padding: 20px
+}
+
+.heroimage img{
+    border-radius: 12px;
+    width: 260px;
+}
+button{
+    background-color:hsl(47, 88%, 63%) ;
+    border: none;
+    width: 86px;
+    border-radius: 4px;
+    height: 30px;
+    font-weight: 800;
+    margin-top: 16px;
+}
+h2{
+    width: 300px;
+    font-size: 20px;
+}
+h2:hover{
+    color:hsl(47, 88%, 63%) ;
+    
+}
+.publish{
+    color: hsl(0, 0%, 7%);
+    font-size: 16px;
+    font-weight: 500;
+}
+.note{
+  
+    font-size: 16px;
+    color: hsl(0, 0%, 43%);
+    line-height: 1.6rem;
+}
+.avatar{
+    display: flex;
+}
+.avatar p{
+    margin-left: 12px;
+    font-weight: 800;
+}
